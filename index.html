@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Klar til start</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Introen: ligger som et sort lag oven på landingssiden -->
+  <div class="stage" id="stage">
+    <button class="scene start is-on" id="start" type="button">
+      <span>Tryk for at starte motoren</span>
+    </button>
+
+    <div class="scene intro" id="intro"></div>
+
+    <div class="scene tacho" id="tacho" aria-hidden="true">
+      <div class="dial">
+        <svg viewBox="0 0 300 300" id="dial-svg"></svg>
+        <div class="dial-glow"></div>
+        <div class="needle"></div>
+        <div class="hub"></div>
+      </div>
+    </div>
+
+    <div class="scene lights" id="lights" aria-hidden="true">
+      <div class="gantry">
+        <i class="lamp"></i><i class="lamp"></i><i class="lamp"></i><i class="lamp"></i><i class="lamp"></i>
+      </div>
+    </div>
+
+    <button class="skip" id="skip" type="button">Spring intro over</button>
+  </div>
+
+  <main id="main">
+
+    <header class="hero">
+      <div class="road-scene" aria-hidden="true">
+        <svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path fill="#1c1618" d="M0 70 C150 20 280 30 420 62 S700 20 860 44 S1090 80 1200 40 V120 H0Z"/>
+          <path fill="#0e0e11" d="M0 96 C120 66 260 70 380 92 S620 104 760 80 S1040 60 1200 92 V120 H0Z"/>
+        </svg>
+        <div class="ground">
+          <div class="road"><div class="dashes"></div></div>
+          <div class="haze"></div>
+          <div class="car"><i></i><i></i></div>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <h1 id="title" tabindex="-1">
+          <span>Vi skal til</span>
+          <span>England</span>
+          <span class="flag">🇬🇧</span>
+        </h1>
+        <p class="hero-sub">Glædelig jul, <span data-text="navn"></span>. Du er faldet i søvn til Top Gear nok gange nu. I foråret 2027 tager vi på forlænget weekend i Clarksons England, og denne gang er du selv med i afsnittet.</p>
+      </div>
+
+      <a class="scroll-cue" href="#turen">Se turen <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <section class="trip" id="turen">
+      <h2 class="rise">I dette afsnit</h2>
+      <ul class="episode">
+        <li class="rise"><strong data-text="navn"></strong> kører lejebil i venstre side af vejen.</li>
+        <li class="rise"><strong>Vi</strong> handler i Clarksons gårdbutik og står i Grand Tour-teltet.</li>
+        <li class="rise"><strong>Asta</strong> læser kort og har ret hele vejen.</li>
+      </ul>
+      <ul class="facts">
+        <li class="rise"><strong>Forlænget weekend</strong><span>Med en fredag eller en mandag oveni.</span></li>
+        <li class="rise"><strong>Lejebil</strong><span>Rattet sidder i højre side. Gearstangen gør ikke.</span></li>
+        <li class="rise"><strong>Base i Cotswolds</strong><span>Bløde bakker, smalle veje og honninggule stenhuse.</span></li>
+      </ul>
+    </section>
+
+    <section class="farm">
+      <div class="farm-head">
+        <h2 class="rise">Clarkson’s Farm-dagen</h2>
+        <p class="lead rise">Du kender stedet fra sofaen. Nu skal du selv stå i køen.</p>
+        <div class="tractor rise" aria-hidden="true"><svg viewBox="0 0 220 150">
+          <path class="t-body" d="M60 74 V22 H118 L130 70 H190 Q198 70 198 80 V108 H60Z"/>
+          <path class="t-window" d="M72 32 H110 L119 70 H72Z"/>
+          <path class="t-body" d="M162 70 V34 H169 V70Z"/>
+          <circle class="t-tyre" cx="62" cy="100" r="44"/><circle class="t-rim" cx="62" cy="100" r="21"/>
+          <circle class="t-tyre" cx="178" cy="118" r="26"/><circle class="t-rim" cx="178" cy="118" r="11"/>
+        </svg></div>
+      </div>
+      <ol class="route">
+        <li class="rise">
+          <h3>Diddly Squat Farm Shop</h3>
+          <p>Gårdbutikken fra serien, denne gang uden en skærm imellem.</p>
+        </li>
+        <li class="rise">
+          <h3>The Farmer’s Dog og Grand Tour-teltet</h3>
+          <p>Clarksons egen pub, hvor teltet fra The Grand Tour har fundet et nyt hjem.</p>
+        </li>
+        <li class="rise">
+          <h3>En Hawkstone ved baren</h3>
+          <p>Øllen med Clarksons egen byg i. Chaufføren må få sin med hjem.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="cars">
+      <h2 class="rise">Britisk bilkultur</h2>
+      <p class="lead rise">Stederne for folk, der ser genudsendelser frivilligt.</p>
+      <ul class="places">
+        <li class="rise">
+          <h3>British Motor Museum</h3>
+          <span class="where">Gaydon</span>
+          <p>Hundredvis af britiske biler under samme tag. Nogle af dem kan sikkert starte.</p>
+        </li>
+        <li class="rise">
+          <h3>Caffeine &amp; Machine</h3>
+          <span class="where">Warwickshire</span>
+          <p>Kaffe, mad og en parkeringsplads, der er bedre end de fleste biludstillinger.</p>
+        </li>
+        <li class="rise">
+          <h3>Brooklands Museum</h3>
+          <span class="where">Surrey</span>
+          <p>Verdens første specialbyggede motorbane fra 1907, med stejle betonsving.</p>
+        </li>
+        <li class="rise">
+          <h3>Ace Cafe London</h3>
+          <span class="where">London</span>
+          <p>Motorcykler, biler og bacon siden 1938.</p>
+        </li>
+        <li class="rise maybe">
+          <h3>Bicester Scramble</h3>
+          <span class="where">Hvis datoen passer</span>
+          <p>Klassikere og særheder samlet på en gammel flyveplads.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="pub">
+      <div class="sign-post rise" aria-hidden="true">
+        <div class="sign"><b>The Royal Oak</b><span>Swallowcliffe</span></div>
+      </div>
+      <div>
+        <h2 class="rise">Bonus: James Mays pub</h2>
+        <p class="lead rise">The Royal Oak i Swallowcliffe. Vi ankommer i et roligt og fornuftigt tempo, som Captain Slow ville have ønsket det.</p>
+      </div>
+    </section>
+
+    <section class="final">
+      <article class="ticket rise">
+        <div class="ticket-main">
+          <h2>Din billet</h2>
+          <dl class="ticket-facts">
+            <div class="wide"><dt>Afsnit</dt><dd>Det med <span data-text="navn"></span> i</dd></div>
+            <div><dt>Passager</dt><dd data-text="navn"></dd></div>
+            <div><dt>Destination</dt><dd>England</dd></div>
+            <div><dt>Afgang</dt><dd>Foråret 2027</dd></div>
+            <div><dt>Varighed</dt><dd>Forlænget weekend</dd></div>
+          </dl>
+          <div class="task">
+            <h3>Din opgave</h3>
+            <p>Vælg en fredag eller mandag, du kan få fri, og giv mig besked.</p>
+          </div>
+          <p class="deadline"><span>Senest</span> <strong data-text="frist"></strong></p>
+        </div>
+        <div class="ticket-stub">
+          <p>Glædelig jul. Du må gerne falde i søvn til Top Gear derovre også.</p>
+          <p class="sign-off">Kærlig hilsen<br><strong>Asta</strong></p>
+        </div>
+      </article>
+    </section>
+
+  </main>
+</body>
+</html>
