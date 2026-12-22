@@ -9,10 +9,13 @@ const TEKST = {
 
 /* Intro-linjerne, én ad gangen. */
 const INTRO = [
-  "I aften…",
-  `…får ${TEKST.navn} ikke sokker`,
-  "Han får heller ikke en bil",
-  "Men han skal ud at køre",
+  "Godt gået, skat",
+  "Du løste gåden…",
+  "…og så er du endelig her",
+  "Du har vist fortjent noget godt",
+  "Det ville være synd…",
+  "…hvis det hele bare var for et par sokker",
+  "Spænd sikkerhedsselen",
 ];
 /* ---------------------------------------------------------------- */
 
