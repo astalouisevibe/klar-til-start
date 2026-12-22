@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex, nofollow">
   <title>Klar til start</title>
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +38,10 @@
       </div>
     </div>
 
-    <button class="skip" id="skip" type="button">Spring intro over</button>
+    <div class="controls" id="controls">
+      <button class="skip" id="skip" type="button">Spring intro over</button>
+      <button class="mute" id="mute" type="button" aria-pressed="false">Slå lyd fra</button>
+    </div>
   </div>
 
   <main id="main">
@@ -74,11 +78,25 @@
         <li class="rise"><strong>Vi</strong> handler i Clarksons gårdbutik og står i Grand Tour-teltet.</li>
         <li class="rise"><strong>Asta</strong> sætter gps'en og har ret hele vejen.</li>
       </ul>
-      <ul class="facts">
-        <li class="rise"><strong>Forlænget weekend</strong><span>Med en fredag eller en mandag oveni.</span></li>
-        <li class="rise"><strong>Lejebil</strong><span>Rattet sidder i højre side. Gearstangen gør ikke.</span></li>
-        <li class="rise"><strong>Base i Cotswolds</strong><span>Bløde bakker, smalle veje og honninggule stenhuse.</span></li>
-      </ul>
+      <figure class="map rise">
+        <svg class="map-svg" viewBox="0 0 505 454" role="img" aria-label="Kort over Sydengland med turens stop: base i Cotswolds, Clarkson’s Farm, British Motor Museum og Caffeine &amp; Machine, Bicester Scramble hvis datoen passer, Ace Cafe London, Brooklands og The Royal Oak.">
+          <rect class="m-land" width="505" height="454"/>
+          <path class="m-sea" d="M-6 290 L16 252 L30 240 L55 220 L91 208 L113 186 L132 166 L120 180 L97 210 L84 230 L67 242 L52 260 L47 272 L49 284 L33 288 L-6 294Z"/>
+          <path class="m-sea" d="M-6 406 L25 394 L57 386 L79 390 L105 400 L117 408 L142 406 L165 414 L179 408 L187 390 L205 386 L225 388 L234 378 L245 350 L261 366 L283 372 L299 374 L322 384 L335 374 L373 368 L402 366 L425 374 L448 384 L455 376 L490 360 L511 354 L511 470 L-6 470Z"/>
+          <path class="m-land" d="M224 396 L237 386 L259 378 L283 384 L287 398 L259 414 L237 408Z"/>
+          <text class="m-sea-label" x="308" y="430">Den Engelske Kanal</text>
+          <text class="m-region" x="172" y="230">Cotswolds</text>
+          <path class="m-route" d="M191 170 Q214 167 230 149 Q239 123 229 98 Q244 133 277 150 Q318 205 384 222 Q366 237 361 260 Q252 256 166 322 Q206 250 191 170"/>
+          <g transform="translate(191 170)"><g class="pin" style="--i:0"><circle class="m-base" r="9"/><circle class="m-dot" r="3.5"/><text class="m-label" text-anchor="end" y="7"><tspan x="-15" dy="0">Base</tspan></text></g></g>
+          <g transform="translate(230 149)"><g class="pin" style="--i:1"><circle class="m-dot" r="7"/><text class="m-label" text-anchor="end" y="-10"><tspan x="-14" dy="0">Clarkson’s Farm</tspan></text></g></g>
+          <g transform="translate(229 98)"><g class="pin" style="--i:2"><circle class="m-dot" r="7"/><text class="m-label" text-anchor="start" y="-6"><tspan x="14" dy="0">Motor Museum og</tspan><tspan x="14" dy="22">Caffeine &amp; Machine</tspan></text></g></g>
+          <g transform="translate(277 150)"><g class="pin" style="--i:3"><circle class="m-maybe" r="7"/><text class="m-label" text-anchor="start" y="7"><tspan x="14" dy="0">Bicester Scramble?</tspan></text></g></g>
+          <g transform="translate(384 222)"><g class="pin" style="--i:4"><circle class="m-dot" r="7"/><text class="m-label" text-anchor="end" y="-8"><tspan x="-14" dy="0">Ace Cafe London</tspan></text></g></g>
+          <g transform="translate(361 260)"><g class="pin" style="--i:5"><circle class="m-dot" r="7"/><text class="m-label" text-anchor="start" y="7"><tspan x="14" dy="0">Brooklands</tspan></text></g></g>
+          <g transform="translate(166 322)"><g class="pin" style="--i:6"><circle class="m-dot" r="7"/><text class="m-label" text-anchor="start" y="7"><tspan x="14" dy="0">The Royal Oak</tspan></text></g></g>
+          </svg>
+        <figcaption>Den præcise rute finder vi ud af sammen.</figcaption>
+      </figure>
     </section>
 
     <section class="farm">

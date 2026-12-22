@@ -100,21 +100,27 @@ h1:focus { outline: none; }
   opacity: 0;
 }
 
-.skip {
+.controls {
   position: absolute;
   z-index: 2;
-  left: 50%;
+  left: 0;
+  right: 0;
   bottom: calc(env(safe-area-inset-bottom) + 18px);
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+.controls.is-on { opacity: 1; }
+.skip, .mute {
   min-height: 48px;
-  padding: 0 22px;
+  padding: 0 16px;
   color: var(--muted);
   font-size: .95rem;
   white-space: nowrap;
-  opacity: 0;
-  transform: translateX(-50%);
-  transition: opacity .4s ease;
 }
-.skip.is-on { opacity: 1; }
+.mute[hidden] { display: none; }
 
 .dial { position: relative; width: min(84vw, 400px, 62vh); aspect-ratio: 1; }
 .dial svg { display: block; width: 100%; height: 100%; }
@@ -272,10 +278,19 @@ section {
 .episode li { margin-top: 18px; font-size: clamp(1.35rem, 5.6vw, 2rem); line-height: 1.28; text-wrap: pretty; }
 .episode strong { color: var(--accent); font-weight: 900; font-stretch: 125%; letter-spacing: -.02em; }
 
-.facts { margin-top: 52px; }
-.facts li { padding: 20px 0; border-top: 1px solid var(--line); }
-.facts strong { display: block; font-size: 1.3rem; font-weight: 800; font-stretch: 125%; line-height: 1.2; }
-.facts span { color: var(--muted); }
+/* Kortet over turen */
+.map { max-width: 720px; margin-top: 52px; }
+.map-svg { display: block; width: 100%; height: auto; border-radius: 12px; }
+.map figcaption { margin-top: 12px; color: var(--muted); }
+.m-land { fill: #1f1f25; }
+.m-sea { fill: #0b0b0e; }
+.m-sea-label { fill: #55555d; font-size: 15px; font-style: italic; text-anchor: middle; letter-spacing: .04em; }
+.m-region { fill: #4a4a52; font-size: 26px; font-weight: 900; font-stretch: 125%; text-anchor: middle; letter-spacing: .02em; }
+.m-route { fill: none; stroke: var(--text); stroke-width: 2.5; stroke-dasharray: 2 9; stroke-linecap: round; opacity: .75; }
+.m-dot { fill: var(--accent); }
+.m-base { fill: var(--night); stroke: var(--text); stroke-width: 3; }
+.m-maybe { fill: var(--night); stroke: var(--accent); stroke-width: 3; stroke-dasharray: 4 3; }
+.m-label { fill: var(--text); font-size: 19px; font-weight: 700; paint-order: stroke; stroke: #1f1f25; stroke-width: 5px; stroke-linejoin: round; }
 
 .farm { background: var(--asphalt); overflow: hidden; }
 .tractor { margin-top: 34px; }
@@ -366,7 +381,6 @@ dt { font-size: .9rem; color: #5d5a55; }
 .sign-off strong { font-size: 2rem; }
 
 @media (min-width: 800px) {
-  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .farm { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
   .farm h2 { font-size: 3.1rem; }
   .farm .route { margin-top: 10px; }
@@ -415,6 +429,10 @@ dt { font-size: .9rem; color: #5d5a55; }
   .tractor.is-in svg { transform: none; }
   .ticket.rise { transform: translateY(70px) rotate(-3deg); }
   .rise.is-in { opacity: 1; transform: none; }
+  .map .m-route { opacity: 0; transition: opacity 1.4s .3s ease; }
+  .map.is-in .m-route { opacity: .75; }
+  .map .pin { opacity: 0; transform: scale(.4); transition: opacity .5s ease, transform .7s var(--ease); transition-delay: calc(.5s + var(--i) * .18s); }
+  .map.is-in .pin { opacity: 1; transform: none; }
   .sign-post.is-in .sign { animation: swing 4.5s ease-in-out both; }
 }
 

@@ -36,4 +36,6 @@ Med en gratis GitHub-konto skal repositoryet være offentligt, for at Pages virk
 
 - Tjek, at navn og frist er rettet, også på den udgivne side.
 - Scan koden med en iPhone, og kør hele forløbet igennem.
+- Motorlyden starter først, når han trykker på startskærmen, og kan slås fra med knappen nederst. Står telefonen på lydløs, spiller iPhone ingen lyd, men resten virker som normalt.
+- Siden er skjult for Google og andre søgemaskiner, men alle med adressen kan stadig åbne den.
 - Vises introen slet ikke, er **Reducer bevægelse** slået til under *Indstillinger → Tilgængelighed → Bevægelse*. Så går siden direkte til indholdet.
